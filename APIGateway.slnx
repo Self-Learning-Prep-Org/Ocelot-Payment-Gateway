@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="APIGateway/APIGateway.csproj" />
-  <Project Path="CustomerManagementMicroservice/CustomerManagementMicroservice.csproj" />
+  <Project Path="APIGateway/APIGatewayServer.csproj" />
+  <Project Path="CustomerMS/CustomerMS.csproj" Id="b50126e6-2b89-4dd5-9ad2-a71df7d3b752" />
+  <Project Path="SalesMS/SalesMS.csproj" />
 </Solution>

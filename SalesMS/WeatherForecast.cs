@@ -1,4 +1,4 @@
-namespace CustomerManagementMicroservice
+namespace SalesMS
 {
     public class WeatherForecast
     {

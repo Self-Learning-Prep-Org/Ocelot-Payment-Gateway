@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace CustomerManagementMicroservice.Controllers
+namespace CustomerMS.Controllers
 {
     [ApiController]
     [Route("[controller]")]
@@ -8,7 +8,7 @@ namespace CustomerManagementMicroservice.Controllers
     {
         private static readonly string[] Summaries = new[]
         {
-            "Freezing", "Bracing", "Chilly", "Cool", "Mild", "Warm", "Balmy", "Hot", "Sweltering", "Scorching"
+            "Customer1", "Customer2", "Customer3"
         };
 
         private readonly ILogger<WeatherForecastController> _logger;

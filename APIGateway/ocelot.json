@@ -1,0 +1,53 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/WeatherForecast",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7086
+        }
+      ],
+      "UpstreamPathTemplate": "/customerlist",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RateLimitOptions": {
+        "EnableRateLimiting": true,
+        "Period": "2s",
+        "PeriodTimespan": 5,
+        "Limit": 1,
+        "ClientWhitelist": [ "admin-client" ],
+        "QuotaExceededMessage": "Too many requests, please try again later.",
+        "HttpStatusCode": 429,
+        "DisableRateLimitHeaders": false
+      }
+
+    },
+    {
+      "DownstreamPathTemplate": "/WeatherForecast",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 7210
+        }
+      ],
+      "UpstreamPathTemplate": "/saleslist",
+      "UpstreamHttpMethod": [ "GET" ],
+      "RateLimitOptions": {
+        "EnableRateLimiting": true,
+        "Period": "20s",
+        "PeriodTimespan": 5,
+        "Limit": 6,
+        "ClientWhitelist": [ "admin-client" ],
+        "QuotaExceededMessage": "Too many requests, please try again later.",
+        "HttpStatusCode": 429,
+        "DisableRateLimitHeaders": false
+      }
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7063"
+  
+  }
+}
