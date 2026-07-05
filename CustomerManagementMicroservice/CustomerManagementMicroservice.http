@@ -1,0 +1,6 @@
+@CustomerManagementMicroservice_HostAddress = http://localhost:5099
+
+GET {{CustomerManagementMicroservice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

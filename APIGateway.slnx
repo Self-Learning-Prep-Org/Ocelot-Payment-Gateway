@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APIGateway/APIGateway.csproj" />
+  <Project Path="CustomerManagementMicroservice/CustomerManagementMicroservice.csproj" />
+</Solution>
